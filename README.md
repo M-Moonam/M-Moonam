@@ -33,7 +33,9 @@ Featured Projects & Repository Highlights
 Let's Connect
 
 LinkedIn: https://www.linkedin.com/in/muhammad-moonam-71067726b/
+
 Email: muhammadmoonam@gmail.com
+
 Location: Hyderabad, Pakistan
 
 "Leveraging software engineering rigor and data analytics to drive business decisions."
