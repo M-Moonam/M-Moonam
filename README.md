@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi there, I'm Muhammad Moonam
 
-<!--
-**M-Moonam/M-Moonam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst | Business Intelligence & SQL Specialist
 
-Here are some ideas to get you started:
+I am a Software Engineering student at Mehran University of Engineering & Technology specializing in Data Analytics, Business Intelligence, and Data-Driven Problem Solving. With a strong foundation in Python, SQL, and Machine Learning, I focus on transforming raw datasets into actionable insights, interactive dashboards, and optimized analytical models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech Stack & Core Competencies
+
+Data Analytics & BI: Data Cleaning, Exploratory Data Analysis (EDA), KPI Dashboards, Predictive Analytics
+Databases & Querying: SQL, MySQL, Database Management Systems (DBMS)
+Programming & Analysis: Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
+Visualization & Tools: Power BI, Advanced Excel, Git/GitHub, VS Code
+
+Experience & Hands-on Work
+
+Python Developer / Data Analyst Intern — Intern Intelligence (Mar 2025 – Apr 2025)
+
+Performed extensive Exploratory Data Analysis (EDA) and data preprocessing using Pandas, NumPy, and Scikit-learn.
+Derived actionable business insights and optimized data-driven logic to improve predictive model performance.
+Managed version control and collaborative workflows using Git/GitHub.
+
+Final Year Project: SignoraX
+
+* Applied advanced classification algorithms and data preprocessing techniques for real-time gesture classification.
+* Structured end-to-end data pipelines for machine learning modeling and optimized on-device processing.
+
+Featured Projects & Repository Highlights
+
+* SQL Data Analysis & Query Optimization — Complex SQL queries leveraging CTEs, Join operations, and Window Functions for business data extraction.
+* Exploratory Data Analysis (EDA) Projects — End-to-end Python data cleaning, visualization (Seaborn/Matplotlib), and statistical insight reports.
+* Power BI & Interactive Dashboards — Visualizing key business metrics and performance indicators for decision-making.
+
+Let's Connect
+
+LinkedIn: https://www.linkedin.com/in/muhammad-moonam-71067726b/
+Email: muhammadmoonam@gmail.com
+Location: Hyderabad, Pakistan
+
+"Leveraging software engineering rigor and data analytics to drive business decisions."
