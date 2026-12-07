@@ -68,7 +68,9 @@ Currently, I am actively expanding my portfolio by building advanced Power BI da
   <br><br>
   📍 <b>Location:</b> Hyderabad, Pakistan
 </p>
+
 ---
+
 <p align="center">
   <i>"Leveraging software engineering rigor and data analytics to drive business decisions."</i>
 </p>
