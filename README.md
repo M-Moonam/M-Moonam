@@ -14,10 +14,10 @@ Currently, I am actively expanding my portfolio by building advanced Power BI da
 
 ### 🛠️ Tech Stack & Core Competencies
 
-- **Data Analytics & BI:** Data Cleaning, Exploratory Data Analysis (EDA), KPI Dashboards, Predictive Analytics
-- **Databases & Querying:** SQL, MySQL, Database Management Systems (DBMS)
-- **Programming & Analysis:** Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
-- **Visualization & Tools:** Power BI, Advanced Excel, Git/GitHub, VS Code
+- **📊 Data Analytics & BI:** Data Wrangling, EDA, Statistical Analysis, KPI Dashboards
+- **🗄️ Databases & Querying:** SQL (MySQL), CTEs, Window Functions, Query Optimization
+- **🐍 Python & ML:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+- **📈 Visualization & Tools:** Power BI, Excel (Pivot Tables, Power Query), Git/GitHub, VS Code
 
 ---
 
