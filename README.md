@@ -1,10 +1,6 @@
 <h1 align="center">Hi there, I'm Muhammad Moonam 👋</h1>
 <h3 align="center">Data Analyst | Business Intelligence & SQL Specialist</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=M-Moonam&label=Profile%20views&color=0e75b6&style=flat" alt="M-Moonam" />
-</p>
-
 ---
 
 ### 👨‍💻 About Me
@@ -24,7 +20,7 @@ I am a Software Engineering student at Mehran University of Engineering & Techno
 ### 💼 Experience & Hands-on Work
 
 **Python Developer / Data Analyst Intern** | *Intern Intelligence* 
-*(Mar 2024 – Apr 2024)* ***(Note: Yahan dates check kar lein, 2025 future mein hai)***
+*(Mar 2024 – Apr 2024)* 
 - Performed extensive Exploratory Data Analysis (EDA) and data preprocessing using Pandas, NumPy, and Scikit-learn.
 - Derived actionable business insights and optimized data-driven logic to improve predictive model performance.
 - Managed version control and collaborative workflows using Git/GitHub.
