@@ -33,22 +33,23 @@ Currently, I am actively expanding my portfolio by building advanced Power BI da
 
 ### 🚀 Featured Projects & Repository Highlights
 
-*   **🎓 Final Year Project: SignoraX**
-    *   Applied advanced classification algorithms and data preprocessing techniques for real-time gesture classification.
-    *   Structured end-to-end data pipelines for machine learning modeling and optimized on-device processing.
-    *   🔗 *[Add your SignoraX Repo Link Here]*
+*   **🎓 Final Year Project: SignoraX (Real-Time Sign Language Translator)**
+    *   **Overview:** Developed an offline, AI-powered mobile application that translates real-time hand gestures of Indo-Pakistan Sign Language (PSL) and American Sign Language (ASL) into text and speech. It also converts text/audio input back into sign language.
+    *   **Problem Solved:** Bridges the critical communication gap between hearing individuals and the deaf community in Pakistan (targeting 2.5M+ deaf individuals).
+    *   **Methodology & Tech:** Built an end-to-end data pipeline for real-time gesture classification. Applied advanced classification algorithms, data preprocessing, and optimized on-device processing for seamless mobile integration.
+    *   **Impact:** Facilitates independent communication in daily life scenarios such as education, healthcare, and routine interactions.
 
 *   **🗄️ SQL Data Analysis & Query Optimization**
-    *   Complex SQL queries leveraging CTEs, Join operations, and Window Functions for business data extraction.
-    *   🔗 *[Add your SQL Repo Link Here]*
+    *   Developed a comprehensive SQL project focusing on relational database design and business data extraction.
+    *   Utilized advanced SQL concepts including CTEs (Common Table Expressions), Complex Joins, and Window Functions to optimize query performance and generate actionable reports.
 
-*   **📊 Power BI & Interactive Dashboards**
-    *   Visualizing key business metrics and performance indicators for decision-making.
-    *   🔗 *[Add your Power BI Repo Link Here]*
+*   **📊 Power BI & Interactive Dashboards (Practice & Insights)**
+    *   Designed multiple interactive dashboards to visualize key business metrics and performance indicators (KPIs).
+    *   Focused on data modeling and creating user-friendly visual narratives to support data-driven decision-making.
 
 *   **🐍 Exploratory Data Analysis (EDA) Projects**
-    *   End-to-end Python data cleaning, visualization (Seaborn/Matplotlib), and statistical insight reports.
-    *   🔗 *[Add your EDA Repo Link Here]*
+    *   Conducted end-to-end data cleaning, feature engineering, and visualization using Python (Pandas, Seaborn, Matplotlib).
+    *   Generated statistical insight reports to uncover underlying trends and patterns in raw datasets.
 
 ---
 
