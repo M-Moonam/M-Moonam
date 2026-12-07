@@ -4,7 +4,11 @@
 ---
 
 ### 👨‍💻 About Me
-I am a Software Engineering student at Mehran University of Engineering & Technology, specializing in Data Analytics, Business Intelligence, and Data-Driven Problem Solving. With a strong foundation in Python, SQL, and Machine Learning, I focus on transforming raw datasets into actionable insights, interactive dashboards, and optimized analytical models.
+I am a Software Engineering graduate from Mehran University of Engineering & Technology, specializing in Data Analytics, Business Intelligence, and SQL. I bridge the gap between complex data and strategic business decisions by transforming raw datasets into actionable insights and interactive dashboards.
+
+My hands-on experience includes working as a Data Analyst Intern, where I performed in-depth data analysis, data preprocessing using Python (Pandas, NumPy), and optimized data-driven logic to improve model performance. I have also built end-to-end data pipelines for real-time classification models as part of my final year project (SignoraX).
+
+Currently, I am actively expanding my portfolio by building advanced Power BI dashboards and optimizing complex SQL queries (using CTEs and Window Functions). I am seeking a full-time Data Analyst or BI role where I can leverage my technical foundation to drive data-driven growth.
 
 ---
 
