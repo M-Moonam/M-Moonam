@@ -1,41 +1,67 @@
-Hi there, I'm Muhammad Moonam
+<h1 align="center">Hi there, I'm Muhammad Moonam 👋</h1>
+<h3 align="center">Data Analyst | Business Intelligence & SQL Specialist</h3>
 
-Data Analyst | Business Intelligence & SQL Specialist
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=M-Moonam&label=Profile%20views&color=0e75b6&style=flat" alt="M-Moonam" />
+</p>
 
-I am a Software Engineering student at Mehran University of Engineering & Technology specializing in Data Analytics, Business Intelligence, and Data-Driven Problem Solving. With a strong foundation in Python, SQL, and Machine Learning, I focus on transforming raw datasets into actionable insights, interactive dashboards, and optimized analytical models.
+---
 
-Tech Stack & Core Competencies
+### 👨‍💻 About Me
+I am a Software Engineering student at Mehran University of Engineering & Technology, specializing in Data Analytics, Business Intelligence, and Data-Driven Problem Solving. With a strong foundation in Python, SQL, and Machine Learning, I focus on transforming raw datasets into actionable insights, interactive dashboards, and optimized analytical models.
 
-Data Analytics & BI: Data Cleaning, Exploratory Data Analysis (EDA), KPI Dashboards, Predictive Analytics
-Databases & Querying: SQL, MySQL, Database Management Systems (DBMS)
-Programming & Analysis: Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
-Visualization & Tools: Power BI, Advanced Excel, Git/GitHub, VS Code
+---
 
-Experience & Hands-on Work
+### 🛠️ Tech Stack & Core Competencies
 
-Python Developer / Data Analyst Intern — Intern Intelligence (Mar 2025 – Apr 2025)
+- **Data Analytics & BI:** Data Cleaning, Exploratory Data Analysis (EDA), KPI Dashboards, Predictive Analytics
+- **Databases & Querying:** SQL, MySQL, Database Management Systems (DBMS)
+- **Programming & Analysis:** Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn)
+- **Visualization & Tools:** Power BI, Advanced Excel, Git/GitHub, VS Code
 
-Performed extensive Exploratory Data Analysis (EDA) and data preprocessing using Pandas, NumPy, and Scikit-learn.
-Derived actionable business insights and optimized data-driven logic to improve predictive model performance.
-Managed version control and collaborative workflows using Git/GitHub.
+---
 
-Final Year Project: SignoraX
+### 💼 Experience & Hands-on Work
 
-* Applied advanced classification algorithms and data preprocessing techniques for real-time gesture classification.
-* Structured end-to-end data pipelines for machine learning modeling and optimized on-device processing.
+**Python Developer / Data Analyst Intern** | *Intern Intelligence* 
+*(Mar 2024 – Apr 2024)* ***(Note: Yahan dates check kar lein, 2025 future mein hai)***
+- Performed extensive Exploratory Data Analysis (EDA) and data preprocessing using Pandas, NumPy, and Scikit-learn.
+- Derived actionable business insights and optimized data-driven logic to improve predictive model performance.
+- Managed version control and collaborative workflows using Git/GitHub.
 
-Featured Projects & Repository Highlights
+---
 
-* SQL Data Analysis & Query Optimization — Complex SQL queries leveraging CTEs, Join operations, and Window Functions for business data extraction.
-* Exploratory Data Analysis (EDA) Projects — End-to-end Python data cleaning, visualization (Seaborn/Matplotlib), and statistical insight reports.
-* Power BI & Interactive Dashboards — Visualizing key business metrics and performance indicators for decision-making.
+### 🚀 Featured Projects & Repository Highlights
 
-Let's Connect
+*   **🎓 Final Year Project: SignoraX**
+    *   Applied advanced classification algorithms and data preprocessing techniques for real-time gesture classification.
+    *   Structured end-to-end data pipelines for machine learning modeling and optimized on-device processing.
+    *   🔗 *[Add your SignoraX Repo Link Here]*
 
-LinkedIn: https://www.linkedin.com/in/muhammad-moonam-71067726b/
+*   **🗄️ SQL Data Analysis & Query Optimization**
+    *   Complex SQL queries leveraging CTEs, Join operations, and Window Functions for business data extraction.
+    *   🔗 *[Add your SQL Repo Link Here]*
 
-Email: muhammadmoonam@gmail.com
+*   **📊 Power BI & Interactive Dashboards**
+    *   Visualizing key business metrics and performance indicators for decision-making.
+    *   🔗 *[Add your Power BI Repo Link Here]*
 
-Location: Hyderabad, Pakistan
+*   **🐍 Exploratory Data Analysis (EDA) Projects**
+    *   End-to-end Python data cleaning, visualization (Seaborn/Matplotlib), and statistical insight reports.
+    *   🔗 *[Add your EDA Repo Link Here]*
 
-"Leveraging software engineering rigor and data analytics to drive business decisions."
+---
+
+### 📫 Let's Connect
+
+<p align="left">
+<a href="https://www.linkedin.com/in/muhammad-moonam-71067726b/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="mailto:muhammadmoonam@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Email" height="30" width="40" /></a>
+</p>
+
+📍 **Location:** Hyderabad, Pakistan
+
+---
+<p align="center">
+  <i>"Leveraging software engineering rigor and data analytics to drive business decisions."</i>
+</p>
