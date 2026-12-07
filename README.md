@@ -24,7 +24,7 @@ Currently, I am actively expanding my portfolio by building advanced Power BI da
 ### 💼 Experience & Hands-on Work
 
 **Python Developer / Data Analyst Intern** | *Intern Intelligence* 
-*(Mar 2024 – Apr 2024)*
+*(Mar 2025 – Apr 2025)*
 - Executed end-to-end data preprocessing and Exploratory Data Analysis (EDA) utilizing **Python (Pandas, NumPy, Scikit-learn)** to clean and transform raw datasets.
 - Engineered data-driven features and optimized logic to enhance predictive model performance, translating findings into actionable business insights.
 - Maintained robust version control and collaborated within agile workflows using **Git/GitHub**, ensuring code integrity and seamless team integration.
