@@ -56,12 +56,18 @@ Currently, I am actively expanding my portfolio by building advanced Power BI da
 ### 📫 Let's Connect
 
 <p align="left">
-<a href="https://www.linkedin.com/in/muhammad-moonam-71067726b/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="mailto:muhammadmoonam@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Email" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-moonam-71067726b/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="20" width="20" align="center" />
+    &nbsp;<b>LinkedIn:</b> Muhammad Moonam
+  </a>
+  <br><br>
+  <a href="mailto:muhammadmoonam@gmail.com" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" height="20" width="20" align="center" />
+    &nbsp;<b>Email:</b> muhammadmoonam@gmail.com
+  </a>
+  <br><br>
+  📍 <b>Location:</b> Hyderabad, Pakistan
 </p>
-
-📍 **Location:** Hyderabad, Pakistan
-
 ---
 <p align="center">
   <i>"Leveraging software engineering rigor and data analytics to drive business decisions."</i>
